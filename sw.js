@@ -1,5 +1,5 @@
 /* 菩提道次第广论 · 藏汉多译逐句自测 · 离线缓存 Service Worker */
-var CACHE = 'gl-multitrans-ghpages-v1';
+var CACHE = 'gl-multitrans-ghpages-v2';
 var ASSETS = [
   'index.html',
   '藏汉逐句自测.html',
